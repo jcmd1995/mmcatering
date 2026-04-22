@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Madalena Miguel MM | Catering de Luxo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050505;
+color:#fff;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba') center/cover no-repeat;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:900px;
+padding:20px;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:72px;
+color:#d4af37;
+letter-spacing:4px;
+}
+
+.subtitle{
+color:#d4af37;
+letter-spacing:3px;
+margin-top:10px;
+}
+
+.hero p{
+margin-top:20px;
+color:#ddd;
+font-size:18px;
+line-height:1.6;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 28px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn-gold{background:#d4af37;color:#000;}
+.btn-gold:hover{background:#f2d77b;}
+
+/* SEÇÕES */
+.section{
+padding:80px 10%;
+}
+
+.title{
+font-family:'Playfair Display',serif;
+font-size:38px;
+text-align:center;
+color:#d4af37;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+gap:30px;
+}
+
+.grid-3{
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+
+.card{
+background:linear-gradient(145deg,#0f0f0f,#1a1a1a);
+padding:30px;
+border-radius:20px;
+border:1px solid rgba(212,175,55,0.2);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#d4af37;
+box-shadow:0 10px 40px rgba(212,175,55,0.15);
+}
+
+.card h3{
+font-family:'Playfair Display',serif;
+color:#d4af37;
+margin-bottom:10px;
+}
+
+img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:18px;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+z-index:999;
+}
+
+/* FORM */
+input,textarea{
+width:100%;
+padding:14px;
+margin-top:12px;
+border-radius:10px;
+border:1px solid #222;
+background:#000;
+color:#fff;
+}
+
+button{
+padding:14px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+margin-top:15px;
+}
+
+.btn-green{background:#25D366;color:#fff;}
+
+footer{
+text-align:center;
+padding:50px;
+border-top:1px solid #222;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="logo">MM</div>
+    <div class="subtitle">CATERING DE LUXO EM LUANDA</div>
+    <p>
+      Experiências gastronómicas exclusivas para eventos de alto nível,
+      com excelência, elegância e sofisticação em cada detalhe.
+    </p>
+    <a href="#contacto" class="btn btn-gold">Solicitar Experiência Privada</a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section">
+  <h2 class="title">Quem Somos</h2>
+  <div class="card">
+    <p>
+      A Madalena Miguel MM Catering é especializada em serviços premium de catering,
+      decoração e organização de eventos exclusivos em Luanda. Criamos experiências únicas,
+      onde cada detalhe é pensado para refletir elegância e sofisticação.
+    </p>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section">
+  <h2 class="title">Experiências Exclusivas</h2>
+  <div class="grid grid-3">
+
+    <div class="card">
+      <h3>Catering de Luxo</h3>
+      <p>Serviço gastronómico premium para eventos privados e corporativos.</p>
+    </div>
+
+    <div class="card">
+      <h3>Eventos Corporativos</h3>
+      <p>Soluções elegantes para empresas e eventos executivos.</p>
+    </div>
+
+    <div class="card">
+      <h3>Serviços Sensíveis</h3>
+      <p>Apoio discreto e respeitoso para cerimónias e óbitos.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section">
+  <h2 class="title">Menu Tradicional Angolano Premium</h2>
+  <div class="grid grid-3">
+
+    <div class="card">
+      <h3>Muamba de Galinha</h3>
+      <p>5.500 Kz — Receita tradicional com apresentação gourmet.</p>
+    </div>
+
+    <div class="card">
+      <h3>Funge com Calulu</h3>
+      <p>4.500 Kz — Clássico angolano reinventado com elegância.</p>
+    </div>
+
+    <div class="card">
+      <h3>Peixe Grelhado Premium</h3>
+      <p>6.000 Kz — Seleção especial com toque de chef.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="section">
+  <h2 class="title">Eventos Realizados</h2>
+  <div class="grid grid-3">
+    <img src="transferir.jpg" />
+    <img src="images (1).jpg" />
+    <img src="images.jpg" />
+  </div>
+</section>
+
+<!-- TESTEMUNHOS -->
+<section class="section">
+  <h2 class="title">Testemunhos</h2>
+  <div class="grid grid-3">
+    <div class="card">“Serviço de nível internacional. Perfeito!”</div>
+    <div class="card">“Transformaram o meu evento num luxo absoluto.”</div>
+    <div class="card">“A melhor experiência de catering em Luanda.”</div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+  <h2 class="title">Reserva Privada</h2>
+
+  <div class="card">
+    <input placeholder="Nome completo" />
+    <input placeholder="Telefone" />
+    <textarea placeholder="Descreva o seu evento"></textarea>
+    <button class="btn-gold">Enviar Pedido</button>
+  </div>
+
+  <p style="text-align:center;margin-top:30px;">📞 923 30 90 65</p>
+  <p style="text-align:center;">📍 Hoje Há Henda, Luanda</p>
+
+  <button class="btn-green" style="display:block;margin:20px auto;" onclick="window.open('https://wa.me/244923309065')">
+    Falar no WhatsApp
+  </button>
+</section>
+
+<!-- WHATSAPP FIXO -->
+<a class="whatsapp" href="https://wa.me/244923309065" target="_blank">
+💬 WhatsApp VIP
+</a>
+
+<footer>
+  © 2026 Madalena Miguel MM Catering — Luxury Event Experiences
+</footer>
+
+</body>
+</html>
